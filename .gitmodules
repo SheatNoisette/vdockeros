@@ -1,0 +1,9 @@
+[submodule "programs/coreutils"]
+	path = programs/coreutils
+	url = https://github.com/vlang/coreutils.git
+[submodule "programs/vlsh"]
+	path = programs/vlsh
+	url = https://github.com/davidsatimewallin/vlsh
+[submodule "programs/vashell"]
+	path = programs/vashell
+	url = https://github.com/SheatNoisette/vashell.git
