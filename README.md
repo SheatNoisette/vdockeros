@@ -11,17 +11,24 @@ of course (Such as musl dynamic linker and 3rd-party libraries).
 
 ## Tools Included written in V
 
-| Tool | Description |
-|------|-------------|
-| Coreutils | Collection of standard Unix utilities |
-| Vashell | A very basic shell |
-| Vlsh | A advanced shell |
+| Tool       | Description                                                     | Link |
+|---         |---                                                              |---   |
+| Coreutils  | Collection of standard Unix utilities                           | https://github.com/vlang/coreutils |
+| Vashell    | Very basic shell                                                | https://github.com/SheatNoisette/vashell |
+| Vlsh       | More advanced shell                                             | https://github.com/davidsatimewallin/vlsh |
+| vping      | Basic IP ping tool                                              | https://github.com/SheatNoisette/vping |
+
 
 More tools will be added, soon.
 
 ## Usage
 
 Docker is required!
+
+Clone the project:
+```bash
+$ git clone --recursive https://github.com/SheatNoisette/vdockeros.git
+```
 
 Build the project:
 ```

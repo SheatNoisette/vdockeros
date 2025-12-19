@@ -7,3 +7,6 @@
 [submodule "programs/vashell"]
 	path = programs/vashell
 	url = https://github.com/SheatNoisette/vashell.git
+[submodule "programs/vping"]
+	path = programs/vping
+	url = https://github.com/SheatNoisette/vping.git
