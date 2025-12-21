@@ -10,3 +10,9 @@
 [submodule "programs/vping"]
 	path = programs/vping
 	url = https://github.com/SheatNoisette/vping.git
+[submodule "programs/vgetw"]
+	path = programs/vgetw
+	url = https://github.com/SheatNoisette/vgetw.git
+[submodule "programs/vahexdump"]
+	path = programs/vahexdump
+	url = https://github.com/SheatNoisette/vahexdump.git
