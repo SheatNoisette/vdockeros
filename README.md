@@ -19,6 +19,7 @@ of course (Such as musl dynamic linker and 3rd-party libraries).
 | vping      | Basic IP ping tool                                              | https://github.com/SheatNoisette/vping |
 | vahexdump  | Basic Hexdump like utility                                      | https://github.com/SheatNoisette/vahexdump |
 |text_editor | Simple text editor from V examples - MIT Licensed               | https://github.com/vlang/v/blob/master/examples/term.ui/text_editor.v |
+| vaed       | Barebone ed clone                                               | https://github.com/SheatNoisette/vaed |
 
 More tools will be added, soon.
 

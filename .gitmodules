@@ -16,3 +16,6 @@
 [submodule "programs/vahexdump"]
 	path = programs/vahexdump
 	url = https://github.com/SheatNoisette/vahexdump.git
+[submodule "programs/vaed"]
+	path = programs/vaed
+	url = https://github.com/SheatNoisette/vaed.git
